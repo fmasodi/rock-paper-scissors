@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #1F2937;
+    padding: 20px 150px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #E5E7EB;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #1F2937;
+    padding: 80px 150px;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #E5E7EB;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #3882F6;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Information Section */
+.information {
+    text-align: center;
+    padding: 50px 20px 90px;
+}
+
+.information h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin-bottom: 45px;
+}
+
+.info-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.info-card {
+    width: 170px;
+}
+
+.info-image {
+    height: 150px;
+    border: 4px solid #3882F6;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Quote Section */
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 200px;
+}
+
+.quote-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1F2937;
+}
+
+.author {
+    text-align: right;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Call to Action */
+.action-section {
+    padding: 90px 150px;
+}
+
+.action-box {
+    background-color: #3882F6;
+    padding: 45px 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.action-box h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.action-box p {
+    font-size: 16px;
+}
+
+.action-button {
+    border: 2px solid white;
+}
+
+/* Footer */
+footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    text-align: center;
+    padding: 35px;
+    font-size: 16px;
+}
