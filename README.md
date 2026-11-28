@@ -1,18 +1,28 @@
+# Rock Paper Scissors
 
-# Landing Page Project
+A five-round JavaScript game where you play against the computer.
 
-This project is part of The Odin Project Foundations course.
+## How to Play
 
-## Description
-A landing page built using HTML and CSS.
+1. Open `index.html` in Microsoft Edge.
+2. In each pop-up, type one word: `rock`, `paper`, or `scissors`. Click OK.
+3. After five rounds, press Ctrl + Shift + J to open the Console and see your final score.
+4. Refresh the page to play again.
 
-## Skills Demonstrated
-- HTML structure
-- CSS styling
-- Flexbox
-- Colors and typography
-- Images
-- Buttons and links
+## Technologies Used
 
-## Author
-My Landing Page Project
+- HTML
+- JavaScript
+
+## What I Learned
+
+- JavaScript functions
+- Variables and parameters
+- Conditional statements
+- Random computer choices using `Math.random()`
+- Loops
+- Tracking scores and declaring a winner
+
+## Project
+
+This project was completed as part of The Odin Project Foundations course.
