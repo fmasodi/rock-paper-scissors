@@ -2,26 +2,11 @@
 
 A five-round JavaScript game where you play against the computer.
 
-## How to Play
+## Live Demo
 
-1. Open `index.html` in Microsoft Edge.
-2. In each pop-up, type one word: `rock`, `paper`, or `scissors`. Click OK.
-3. After five rounds, press Ctrl + Shift + J to open the Console and see your final score.
-4. Refresh the page to play again.
+[Play Rock Paper Scissors](https://fmasodi.github.io/rock-paper-scissors/)
 
-## Technologies Used
-
-- HTML
-- JavaScript
-
-## What I Learned
-
-- JavaScript functions
-- Variables and parameters
-- Conditional statements
-- Random computer choices using `Math.random()`
-- Loops
-- Tracking scores and declaring a winner
+The game uses browser prompts for each round and shows your final score in the developer console.
 
 ## Project
 
